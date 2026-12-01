@@ -6,6 +6,9 @@ I build **embedded systems and IoT** projects with ESP32 and Arduino, writing Em
 
 📍 Aluva, Ernakulam, Keralam &nbsp;·&nbsp; 📧 [nadeerkn4@gmail.com](mailto:nadeerkn4@gmail.com)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammed-nadeer-k-n-50477b338)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nadeerkn4@gmail.com)
+
 ---
 
 ## 🛠️ Tech Stack
